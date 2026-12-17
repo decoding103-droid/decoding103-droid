@@ -27,13 +27,14 @@ I like taking an idea all the way to something you can open and use: a grammar m
 <p><a href="https://huggingface.co/spaces/AnishaCreates/Correct"><b>Try it live</b></a> | <a href="https://github.com/decoding103-droid/CORRECT">Source</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://decoding103-droid.github.io/GalaxyPrompt/"><img src="./assets/galaxyprompt.svg" width="100%" alt="GalaxyPrompt cover art" /></a>
-<h3>GalaxyPrompt</h3>
-  <img 
+<a href="https://decoding103-droid.github.io/GalaxyPrompt/">
+    <img 
    src="./Front%20page%20img.jpeg"
   alt="GalaxyPrompt cinematic portfolio homepage"
   width="100%"
-/>
+/></a>
+<h3>GalaxyPrompt</h3>
+ 
 <p>A cinematic, space-themed portfolio built around visual storytelling, smooth scrolling and interactive sections.</p>
 <p><code>HTML</code> <code>Three.js</code> <code>GSAP</code> <code>Lenis</code></p>
 <p><a href="https://decoding103-droid.github.io/GalaxyPrompt/"><b>Live site</b></a> | <a href="https://github.com/decoding103-droid/GalaxyPrompt">Source</a></p>
