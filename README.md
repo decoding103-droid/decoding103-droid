@@ -88,7 +88,7 @@ With **CORRECT** I worked on model integration, testing, evaluation and the inte
 
 <img src="https://streak-stats.demolab.com?user=decoding103-droid&theme=tokyonight&hide_border=true&background=0A0E1A&ring=8B5CF6&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub contribution streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=decoding103-droid&bg_color=0a0e1a&color=c7d2fe&line=8b5cf6&point=22d3ee&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
 
 <br/>
 
