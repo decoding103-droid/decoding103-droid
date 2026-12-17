@@ -42,14 +42,21 @@ I like taking an idea all the way to something you can open and use: a grammar m
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://decoding103-droid.github.io/Summer-Project-Wedding-Anisha-Pandit-/"><img src="https://github.com/user-attachments/assets/9421ae71-d81b-49e2-a1f6-9a47c00c28d2" width="100%" alt="Wedding Venue Management home page" /></a>
+<a href="https://decoding103-droid.github.io/Summer-Project-Wedding-Anisha-Pandit-/">
+ <img src="./project%20front%20page.jpeg"
+     alt="Project preview"
+     width="100%">
+</a>
 <h3>Wedding Venue Management</h3>
 <p>Venue bookings, customers and reports. Started as a menu-driven C++ application with file handling, then became a web app.</p>
 <p><code>C++</code> <code>HTML</code> <code>JavaScript</code></p>
 <p><a href="https://decoding103-droid.github.io/Summer-Project-Wedding-Anisha-Pandit-/"><b>Web demo</b></a> | <a href="https://github.com/decoding103-droid/Project-by-Anisha-Pandit">C++ source</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/decoding103-droid/Excel-Project"><img src="https://github.com/user-attachments/assets/f66890dc-5a48-4881-8bfb-a8563b233b91" width="100%" alt="AI Agent Performance Dashboard" /></a>
+<a href="https://github.com/decoding103-droid/Excel-Project">
+  <img src="./excel%20from%20page.jpeg"
+     alt="Excel Dashboard"
+     width="100%"></a>
 <h3>AI Agent Performance Dashboard</h3>
 <p>An interactive Excel dashboard for AI agent testing data, with KPIs, PivotTables and PivotCharts.</p>
 <p><code>Excel</code> <code>Data analysis</code> <code>Dashboards</code></p>
