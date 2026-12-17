@@ -75,13 +75,7 @@ With **CORRECT** I worked on model integration, testing, evaluation and the inte
 - Turning models into usable apps with Gradio
 - Machine learning fundamentals and data analysis
 
-## Toolkit
 
-<div align="center">
-
-<img src="./assets/skills3d.svg" width="100%" alt="Rotating 3D sphere of my toolkit: Python, C, C++, Java, HTML, CSS, JavaScript, React, Three.js, PyTorch, Transformers, Gradio, Excel, Git, GitHub, IoT, GSAP, Lenis" />
-
-</div>
 
 ## Current direction
 
